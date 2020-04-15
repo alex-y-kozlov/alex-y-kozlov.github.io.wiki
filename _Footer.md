@@ -1,0 +1,1 @@
+This is **the** custom footer with a [link to home](/)
